@@ -1,0 +1,11 @@
+# 构建中间产物
+modbuild/
+*.zip
+
+# 生成的翻译产物（可由 make_lbu2_cn.ps1 重建）
+lbu2_zh_cn.json
+
+# 本地路径与日志
+*.log
+.vscode/
+.idea/
